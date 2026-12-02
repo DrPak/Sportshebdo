@@ -1,0 +1,38 @@
+/* Thème : change juste ces variables pour reprendre les couleurs Am'Sports */
+:root { --brand:#e8590c; --brand-dark:#c24a0a; --bg:#faf7f4; --card:#fff; --text:#1f1a17; --muted:#7a6f68; --line:#ece4de; --ok:#2b8a3e; --ko:#c92a2a; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--text); }
+.wrap { max-width: 640px; margin: 0 auto; padding: 12px 14px 90px; }
+header.top { display:flex; justify-content:space-between; align-items:center; padding:8px 0 12px; }
+header.top h1 { font-size:20px; margin:0; color:var(--brand); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:10px; }
+.card h3 { margin:0 0 4px; font-size:16px; }
+.muted { color:var(--muted); font-size:13px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center; }
+button { font:inherit; border:0; border-radius:10px; padding:10px 14px; background:var(--brand); color:#fff; font-weight:600; cursor:pointer; }
+button:hover { background:var(--brand-dark); }
+button.ghost { background:transparent; color:var(--brand); border:1px solid var(--brand); }
+button.link { background:none; color:var(--muted); padding:4px 8px; font-weight:400; }
+button:disabled { opacity:.5; cursor:default; }
+input { font:inherit; width:100%; padding:11px; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; }
+nav.tabs { position:fixed; bottom:0; left:0; right:0; display:flex; background:#fff; border-top:1px solid var(--line); }
+nav.tabs button { flex:1; background:none; color:var(--muted); border-radius:0; padding:14px 4px; }
+nav.tabs button.on { color:var(--brand); box-shadow: inset 0 3px 0 var(--brand); }
+.badge { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:#eee; }
+.badge.paid, .badge.confirmed { background:#d3f9d8; color:var(--ok); }
+.badge.failed, .badge.refunded, .badge.cancelled, .badge.abandoned { background:#ffe3e3; color:var(--ko); }
+.big { font-size:34px; font-weight:800; color:var(--brand); }
+.toast { position:fixed; top:12px; left:12px; right:12px; max-width:616px; margin:0 auto; background:#1f1a17; color:#fff; padding:12px 14px; border-radius:12px; z-index:9; }
+.pos { color:var(--ok); font-weight:700; } .neg { color:var(--ko); font-weight:700; }
+
+/* ---- Admin ---- */
+.wrap.wide { max-width: 900px; }
+.grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:10px; margin:10px 0; }
+@media (min-width: 700px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+.stat { margin:0; } .stat .big { font-size:24px; }
+select { font:inherit; padding:10px; border:1px solid var(--line); border-radius:10px; background:#fff; margin-bottom:8px; max-width:100%; }
+.card.click { cursor:pointer; }
+.barrow { display:grid; grid-template-columns: 110px 1fr auto; gap:8px; align-items:center; margin:6px 0; font-size:13px; }
+.bar { background:var(--line); border-radius:99px; height:10px; overflow:hidden; } .bar i { display:block; height:100%; background:var(--brand); }
+details summary { cursor:pointer; font-weight:600; }
+nav.tabs small { font-size:11px; }
